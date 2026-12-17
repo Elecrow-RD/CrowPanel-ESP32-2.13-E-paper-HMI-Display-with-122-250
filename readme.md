@@ -6,7 +6,12 @@
 
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
-| 1    | V1.0     | V1.0     | latest |
+| 1    | V1.0     | V1.0     | old |
+| 2    | V1.2     | V1.0     | latest |
+
+## New Version Update
+
+**Version 1.2** features an upgraded Flash device; all other aspects remain the same as in previous versions.
 
 ### 3, product information
 
